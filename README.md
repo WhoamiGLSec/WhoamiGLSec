@@ -1,5 +1,4 @@
-<!-- Troque SEU_USUARIO, nos 3 links do fim do arquivo, pelo seu usuário do GitHub.
-     Layout inspirado no perfil de github.com/kamillyvm -->
+<!-- Layout inspirado no perfil de github.com/kamillyvm -->
 
 <div align="center">
   <img width="100%" src="./hero.svg" alt="Gabriel Fontoura, segurança cibernética">
@@ -89,8 +88,8 @@
 ##
 
 <div align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=SEU_USUARIO&theme=midnight-purple&hide_rank=true&show_icons=true&locale=pt-br" alt="Estatísticas do GitHub">
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=midnight-purple&locale=pt-br" alt="Linguagens mais usadas">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=WhoamiGLSec&theme=midnight-purple&hide_rank=true&show_icons=true&locale=pt-br" alt="Estatísticas do GitHub">
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=WhoamiGLSec&layout=compact&theme=midnight-purple&locale=pt-br" alt="Linguagens mais usadas">
   <br><br>
-  <img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&style=flat-square&color=7E22CE&label=visitas" alt="Visitas ao perfil">
+  <img src="https://komarev.com/ghpvc/?username=WhoamiGLSec&style=flat-square&color=7E22CE&label=visitas" alt="Visitas ao perfil">
 </div>
